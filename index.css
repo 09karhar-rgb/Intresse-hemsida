@@ -4,7 +4,8 @@
 
 img {
   max-width: 100%;
-  height: auto;
+  height: 400px;
+  object-fit: cover;
 }
 
 body {
@@ -193,7 +194,8 @@ div.gallery-itemlol:hover {
 
 div.gallery-itemlol img {
   width: 100%;
-  height: auto;
+  height: 400px;
+  object-fit: cover;
 }
 
 div.gallery-itemlol div.desc {
