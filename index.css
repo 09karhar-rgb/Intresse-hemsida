@@ -79,7 +79,7 @@ div.bilder-grejer:hover {
 
 div.bilder-grejer img {
   width: 100%;
-  height: auto;
+  height: 400px;
   display: grid;
   justify-content: center;
   align-items: center;
@@ -162,7 +162,8 @@ div.gallery-itemMonster:hover {
 
 div.gallery-itemMonster img {
   width: 100%;
-  height: auto;
+  height: 250px;
+  object-fit: cover;
 }
 
 div.gallery-itemMonster div.desc {
