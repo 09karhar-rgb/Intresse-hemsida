@@ -3,6 +3,7 @@
 }
 
 img {
+  display: block;
   max-width: 100%;
   height: auto;
   object-fit: cover;
@@ -82,10 +83,6 @@ div.bilder-grejer:hover {
 div.bilder-grejer img {
   width: 100%;
   height: auto;
-  display: grid;
-  justify-content: center;
-  align-items: center;
-  
 }
 
 div.desc {
@@ -99,8 +96,9 @@ div.bilder-grejer div.desc {
 }
 
 
-p { 
-	font-size: clamp(16px, 1.4vw, 20px);
+p {
+  font-size: clamp(16px, 1.4vw, 20px);
+  font-family: "Comic Sans MS", cursive;
 }
 
 div.bok {
@@ -112,13 +110,14 @@ div.bok {
 div.gallery {
   display: flex;
   flex-wrap: wrap;
-  justify-content: flex-start;
+  justify-content: center;
 }
 
 div.gallery-itemBok {
   margin: 5px;
   border: 1px solid #ccc;
   width: 180px;
+  background-color: white;
 }
 
 div.gallery-itemBok:hover {
@@ -143,18 +142,18 @@ h2 {
 }
 
 #VarförBok {
-	text-align: center
+  text-align: center;
 }
 
 #Länk {
-	text-align: center
-	
+  text-align: center;
 }
 
 div.gallery-itemMonster {
   margin: 5px;
   border: 1px solid #ccc;
   width: 180px;
+  background-color: white;
 }
 
 div.gallery-itemMonster:hover {
@@ -172,14 +171,8 @@ div.gallery-itemMonster div.desc {
   text-align: center;
 }
 
-p {
-	font-family: "Comic Sans MS", cursive;
-}
-
 .p1 {
- font-family: "Comic Sans MS", cursive;
-  text-align: center
- 
+  text-align: center;
 }
 
 main.inehålllol div.gallery {
@@ -192,6 +185,7 @@ main.inehålllol div.gallery {
 
 div.gallery-itemlol {
   border: 1px solid #ccc;
+  background-color: white;
 }
 
 div.gallery-itemlol:hover {
@@ -234,9 +228,5 @@ div.gallery-itemlol div.desc {
 
   div.bilder-grejer {
     width: 100%;
-  }
-
-  div.gallery {
-    justify-content: center;
   }
 }
