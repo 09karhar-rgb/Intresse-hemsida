@@ -184,10 +184,16 @@ p {
  
 }
 
+main.inehålllol div.gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
 div.gallery-itemlol {
-  margin: 5px;
   border: 1px solid #ccc;
-  width: 350px;
 }
 
 div.gallery-itemlol:hover {
@@ -224,10 +230,15 @@ div.gallery-itemlol div.desc {
     text-align: center;
   }
 
-  div.bilder-grejer,
-  div.gallery-itemBok,
-  div.gallery-itemMonster,
-  div.gallery-itemlol {
+  main.inehålllol div.gallery {
+    grid-template-columns: 1fr;
+  }
+
+  div.bilder-grejer {
     width: 100%;
+  }
+
+  div.gallery {
+    justify-content: center;
   }
 }
