@@ -12,10 +12,12 @@ body {
   background-color: lightblue;
   margin: 0;
   padding: 0;
+  font-family: Verdana, sans-serif;
 }
 
 h1 {
   font-size: clamp(28px, 5vw, 56px);
+  font-family: Georgia, serif;
   text-align: center;
   color: black;
 }
@@ -28,7 +30,8 @@ header {
 ul.topnav {
   display: flex;
   list-style-type: none;
-  margin: 0;
+  margin-top: 30px;
+  margin-bottom: 30px;
   padding: 0;
   background-color: rgba(255, 255, 255, 0.4);
 }
@@ -49,28 +52,25 @@ ul.topnav li a:hover {
 
 
 .innehall {
-  display: flex;           
-  align-items: flex-start;  
-  gap: 30px;                
   padding: 20px;
 }
 
-.text-vanster {
-  flex: 1;                  
+.text-under {
+  margin-top: 20px;
   font-size: clamp(16px, 1.5vw, 20px);
   line-height: 1.5;
 }
 
 div.bilder {
-  flex: 2;                  
   display: flex;
+  justify-content: center;
   flex-wrap: wrap;         
   gap: 15px;
 }
 
 div.bilder-grejer {
   border: 1px solid #ccc;
-  width: 180px;
+  width: 350px;
   background-color: white;
 }
 
@@ -80,7 +80,7 @@ div.bilder-grejer:hover {
 
 div.bilder-grejer img {
   width: 100%;
-  height: 270px;
+  height: auto;
   display: grid;
   justify-content: center;
   align-items: center;
@@ -89,6 +89,7 @@ div.bilder-grejer img {
 
 div.desc {
   font-size: clamp(14px, 1.2vw, 18px);
+  font-family: "Trebuchet MS", sans-serif;
 }
 
 div.bilder-grejer div.desc {
@@ -185,7 +186,7 @@ p {
 div.gallery-itemlol {
   margin: 5px;
   border: 1px solid #ccc;
-  width: 250px;
+  width: 350px;
 }
 
 div.gallery-itemlol:hover {
@@ -194,7 +195,8 @@ div.gallery-itemlol:hover {
 
 div.gallery-itemlol img {
   width: 100%;
-  height: 270px;
+  height: auto;
+  aspect-ratio: 16 / 9;
   object-fit: cover;
 }
 
@@ -210,13 +212,7 @@ div.gallery-itemlol div.desc {
 @media (max-width: 700px) {
 
   .innehall {
-    flex-direction: column;
     padding: 10px;
-    gap: 15px;
-  }
-
-  div.bilder {
-    justify-content: center;
   }
 
   ul.topnav {
