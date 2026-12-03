@@ -59,6 +59,7 @@ ul.topnav li a:hover {
   margin-top: 20px;
   font-size: clamp(16px, 1.5vw, 20px);
   line-height: 1.5;
+  text-align: center;
 }
 
 div.bilder {
